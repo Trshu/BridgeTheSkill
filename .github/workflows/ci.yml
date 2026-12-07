@@ -25,4 +25,4 @@ jobs:
           python -m streamlit run app.py --server.headless true --server.address 127.0.0.1 --server.port 8501 > streamlit.log 2>&1 &
           server_pid=$!
           trap 'kill "$server_pid" 2>/dev/null || true' EXIT
-          curl --retry 20 --retry-connrefused --retry-delay 1 --max-time 5 --fail --silent --
+          curl --retry 20 --retry-connrefused --retry-delay 1 --max-time 5 --fail --silent --show-error http://127.0.0.1:8501/_stcore/health || { cat streamlit.log; exit 1; }
