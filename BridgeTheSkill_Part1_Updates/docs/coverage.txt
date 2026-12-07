@@ -1,9 +1,0 @@
-Name                 Stmts   Miss  Cover   Missing
---------------------------------------------------
-alpha_analysis.py       19     19     0%   2-34
-app.py                  42     42     0%   2-56
-database.py             88      3    97%   77, 230, 273
-init_db.py              12     12     0%   1-13
-recommendations.py      42      7    83%   39, 93-99
---------------------------------------------------
-TOTAL                  203     83    59%
